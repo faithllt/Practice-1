@@ -25,7 +25,7 @@ feedback — making it a great first C++ project!
 | 60 – 69       |   C   |
 | Below 60      |   F   |
 
-## Challenges
+## Ideas to build on later
 - Find the highest and lowest-scoring subject
 - Add input validation (reject scores below 0 or above 100)
 - Move grade calculation into its own function
